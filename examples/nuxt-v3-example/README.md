@@ -1,6 +1,11 @@
 # Nuxt Vue 3 Example
 
-To run the example,
+Run these commands from the repository root to install dependencies and build the local SDK:
+
+```shell
+pnpm install
+pnpm run build
+```
 
 1. Create a `.env` file at the repository root:
 ```dotenv

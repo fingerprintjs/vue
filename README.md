@@ -299,7 +299,14 @@ To ask questions or provide feedback, use [Issues](https://github.com/fingerprin
 
 ## Examples
 
-You can find the following examples in the [examples](examples) directory:
+Both examples use the local `@fingerprint/vue` package. Before the first run, install the workspace dependencies and build the SDK from the repository root:
+
+```shell
+pnpm install
+pnpm run build
+```
+
+Follow the instructions for your example to configure a public API key and start the development server:
 
 - [SPA Application](examples/spa-v3-example)
 - [Nuxt Application](examples/nuxt-v3-example)
