@@ -16,7 +16,9 @@ pnpm install
 
 This repository contains the Vue 3 SDK at the repository root and example applications in the [examples](./examples) directory.
 
-To rebuild the SDK on file changes, run:
+The examples import the local SDK from `dist`. After installing dependencies, build it once with `pnpm run build` before starting an example.
+
+If you are editing the SDK, you can instead build it in watch mode in a separate terminal:
 
 ```shell
 pnpm watch
