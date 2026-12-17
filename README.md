@@ -217,7 +217,17 @@ export default defineNuxtConfig({
 });
 ```
 
-See the [example Nuxt Application](examples/nuxt-v3-example) for more details.
+Nuxt renders components on the server by default. Components that use the Fingerprint SDK need browser APIs, so wrap them in Nuxt's `<ClientOnly>` component to prevent server-side rendering errors:
+
+```vue
+<template>
+  <ClientOnly>
+    <VisitorDataRoot />
+  </ClientOnly>
+</template>
+```
+
+Here, `VisitorDataRoot` is a component that uses the SDK. The [Nuxt example application](https://github.com/fingerprintjs/vue/tree/main/examples/nuxt-v3-example) shows the full setup, including the client-only wrapper.
 
 ## Linking and tagging information
 
