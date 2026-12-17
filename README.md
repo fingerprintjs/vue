@@ -217,7 +217,18 @@ export default defineNuxtConfig({
 });
 ```
 
-See the [example Nuxt Application](examples/nuxt-v3-example) for more details.
+When using server-side rendering, wrap the component that uses the Fingerprint plugin in `<ClientOnly>`.
+The plugin is registered only in the browser, so it is unavailable during server rendering.
+
+```html
+<template>
+  <ClientOnly>
+    <VisitorDataRoot />
+  </ClientOnly>
+</template>
+```
+
+See the [example Nuxt Application](https://github.com/fingerprintjs/vue/tree/main/examples/nuxt-v3-example) for more details.
 
 ## Linking and tagging information
 
@@ -302,7 +313,7 @@ To ask questions or provide feedback, use [Issues](https://github.com/fingerprin
 You can find the following examples in the [examples](examples) directory:
 
 - [SPA Application](examples/spa-v3-example)
-- [Nuxt Application](examples/nuxt-v3-example)
+- [Nuxt Application](https://github.com/fingerprintjs/vue/tree/main/examples/nuxt-v3-example)
 
 ## License
 
